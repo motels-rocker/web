@@ -80,3 +80,7 @@ persisted_queries.json
 .eslintcache
 
 .vercel
+
+# Local environment files
+.env
+.env.local
